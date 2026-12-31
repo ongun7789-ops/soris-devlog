@@ -1,0 +1,1 @@
+const fs=require('fs');const posts=fs.readdirSync('posts').filter(x=>x.endsWith('.json')).map(x=>JSON.parse(fs.readFileSync('posts/'+x,'utf8'))).sort((a,b)=>b.date.localeCompare(a.date));fs.writeFileSync('posts.json',JSON.stringify(posts));
