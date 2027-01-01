@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoriGaming — Sori World: Miami</title>
+<meta name="description" content="Explore Sori World: Miami, a single-player open-world driving game by SoriGaming. Play the demo, compare editions and watch the trailers.">
+<meta property="og:title" content="Sori World: Miami | SoriGaming">
+<meta property="og:image" content="https://sorigaming.netlify.app/assets/miami.webp">
+<meta name="theme-color" content="#090912">
+<link rel="icon" href="assets/s.svg"><link rel="preload" as="image" href="assets/miami.webp">
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="assets/s.svg" alt="">SORI<span>GAMING</span></a>
+<nav id="links"><a href="#home" data-tr="Ana sayfa">Home</a><a href="#games" data-tr="Oyunlar">Games</a><a href="#media" data-tr="Medya">Media</a><a href="#devlog" data-tr="Günlük">Devlog</a><a href="#about" data-tr="Hakkımda">About</a><a href="#faq" data-tr="SSS">FAQ</a></nav>
+<div class="social">
+<a href="https://x.com/sorigaming01" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.8 2H22l-7.3 8.4L23 22h-6.5l-5.2-7.1L5.1 22H2l7.8-9L1.7 2h6.7l4.7 6.4zM17.5 20h1.8L7.4 4H5.5z"/></svg></a>
+<a href="https://www.youtube.com/@SoriGaming001" aria-label="YouTube"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4 4Q12 3 20 4Q24 4 24 12T20 20Q12 21 4 20Q0 20 0 12T4 4M10 8V16L17 12Z"/></svg></a>
+<button id="lang" data-tr="EN">TR</button>
+<a class="store" href="https://sorigaming.itch.io">itch.io ↗</a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links">☰</button>
+</div></div></header>
+<main>
+<section id="home"><div class="back"></div>
+<div class="wrap hero">
+<div class="intro"><small data-tr="Açık dünya  /  Sürüş">Open world  /  Driving</small>
+<h1>SORI WORLD<br><em>MIAMI</em></h1>
+<p data-tr="Senin şehrin. Senin arabaların. Senin hikâyen.">Your city. Your cars. Your story.</p>
+<div class="actions"><a class="btn" href="#games" data-tr="Sürümleri keşfet →">Explore editions →</a><button class="btn ghost" data-film="0"><i></i><span data-tr="Fragmanı izle">Watch trailer</span></button></div></div>
+<div class="controls"><div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><b id="num">01</b><span class="meter"></span>03</div><span id="tag" aria-live="polite">ULTIMATE EDITION</span></div>
+</div></section>
+<div class="wrap">
+<section id="games"><small data-tr="Oyunlar">Games</small><h2 data-tr="Sürümünü seç">Choose your edition</h2><div class="grid" id="cards"></div></section>
+<section id="media"><small data-tr="Medya">Media</small><h2 data-tr="Fragmanlar">Trailers</h2><div class="grid" id="movies"></div>
+<h3 data-tr="Miami’den kareler">Miami gallery</h3><div id="gallery"></div></section>
+<section id="devlog"><small data-tr="Geliştirme günlüğü">Devlog</small><h2 data-tr="Kaputun altında">Under the hood</h2>
+<div class="split"><img src="assets/alex.webp" loading="lazy" alt="Alex &amp; BMV R46"><div>
+<h3 data-tr="Alex’in ilk yolculuğu">Alex’s first drive</h3>
+<p data-tr="Ultimate fragmanı için önce Alex’i babasının arabasına doğru yürürken gösterdim. Yarıştan önce o kısa sessizliği istedim. Babasının son yarışında ne olmuştu?">For the Ultimate teaser, I wanted a quiet moment before the race. Alex walks up to his father’s car on the waterfront. What really happened in his father’s last race?</p>
+<p data-tr="Sahneleri oyunun modelleriyle özel olarak hazırladım. Motor ve liman seslerini oyundaki Midnight Run parçasıyla birleştirdim.">I staged the shots with the game’s models and mixed the engine sounds and harbor ambience with “Midnight Run” from the in-game radio.</p>
+<button data-film="0" class="link" data-tr="Tanıtımı izle ↗">Watch the teaser ↗</button></div></div>
+<details><summary data-tr="Yol haritası · Ultimate Edition">Roadmap · Ultimate Edition</summary><p data-tr="Sırada NPC diyaloglarını, farklı açılardan araç hasarını ve araca binme animasyonlarını test etmek var. Windows paketini doğruladıktan sonra sistem gereksinimlerini paylaşacağım.">Next I’m testing branching conversations, vehicle damage from different angles and door animations for each car. I’ll share system requirements after testing the Windows build.</p></details></section>
+<section id="about"><small data-tr="Geliştirici">About the developer</small><div class="split"><div><h2 data-tr="Selam, ben Sori.">Hey, I’m Sori.</h2><p data-tr="Türkiye’den bağımsız bir oyun geliştiricisiyim. Yaklaşık iki üç yıldır kod yazıyorum. SoriGaming adıyla Sori World: Miami’yi tek başıma geliştiriyorum. Bazı kodlama işlerinde yapay zekâdan da yardım alıyorum.">I’m a solo game developer from Türkiye. I’ve been coding for about two to three years, and I’m building Sori World: Miami under the name SoriGaming. I sometimes use AI to help with coding.</p>
+<p data-tr="Miami’de en sevdiğim şey, görevden çıkıp sahil yolunda amaçsızca araba sürebilmek. Senin favori rotanı da merak ediyorum.">My favorite part of Miami is leaving a mission behind and taking the long way home along the coast. I’d love to hear which route you take.</p>
+<a class="link" href="https://x.com/sorigaming01">X @sorigaming01 ↗</a>　<a class="link" href="https://www.youtube.com/@SoriGaming001">YouTube ↗</a></div><img loading="lazy" src="assets/drive.webp" alt="Miami"></div></section>
+<section id="faq"><small data-tr="Oyuncu rehberi">Player guide</small><h2 data-tr="Sık sorulan sorular">FAQ</h2><div id="questions"></div></section>
+</div></main>
+<footer class="wrap"><span>© 2027 SoriGaming</span><a href="https://sorigaming.itch.io">itch.io ↗</a><a href="#home" data-tr="Başa dön ↑">Back to top ↑</a></footer>
+<dialog aria-labelledby="caption"><div class="bar"><strong id="caption"></strong><button id="close" aria-label="Close">×</button></div><div id="viewer"></div></dialog>
+</body></html>
